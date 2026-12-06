@@ -1,0 +1,24 @@
+# Neurobuddy coach web adapter + optimized v0.7.1 scientific requirements
+-r requirements-pipeline.txt
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.9,<1
+httpx>=0.27,<1
+anthropic>=2.14,<3
+# P01 HRV raw-ECG beat detection
+neurokit2>=0.2.10,<0.4
+# P01 public-dataset connector (Zenodo graded-test workbooks are .xlsx)
+openpyxl>=3.1,<4
+# Lab report PDFs (P01 biomarkers, P05 recovery blood markers): text layer only, BSD licence
+pypdf>=5,<7
+# opentelemetry-api 1.46 made get_logger() keyword-only; FastAPI 0.165's built-in
+# telemetry still passes positional args, so every request returns 500. Keep <1.46
+# until FastAPI catches up (FastAPI itself needs >=1.44).
+opentelemetry-api>=1.44,<1.46
+# P03 gait / running: pose from side-view video (MediaPipe Pose Landmarker, Apache-2.0; model files are
+# downloaded on first use and pinned by SHA-256), video decoding, and Deflate64 members of the Running
+# Injury Clinic archive (read with byte ranges, never downloaded whole)
+mediapipe>=0.10.20,<2
+# (OpenCV comes with mediapipe as opencv-contrib-python; it needs the system libraries libgl1, libegl1,
+# libgles2 and libglib2.0-0, which python:3.13-slim does not have)
+inflate64>=1.0,<2

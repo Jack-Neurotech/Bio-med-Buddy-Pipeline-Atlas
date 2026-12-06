@@ -1,0 +1,7 @@
+# TEMPLATE: heart-rate response and recovery test, one row per HR sample.
+# test_date: YYYY-MM-DD
+# protocol: submax_cycle_10min_seated_recovery
+# recovery_posture: seated
+# Columns: time_s, hr_bpm, phase (rest, then exercise, then recovery), optional workload_w.
+# Record at least 60 s of rest and 120 s of recovery.
+time_s,hr_bpm,phase,workload_w

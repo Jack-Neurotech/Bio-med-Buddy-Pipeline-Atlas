@@ -1,0 +1,4 @@
+# TEMPLATE: HRV from RR intervals. Delete these # lines if you like; they are ignored.
+# One row per beat-to-beat interval, in order. Column rr_ms = milliseconds (or rr_s = seconds).
+# Record at rest under one protocol (e.g. supine, morning, 5 min). At least 3 baseline shelves are needed.
+rr_ms

@@ -1,0 +1,9 @@
+# SYNTHETIC FIXTURE: not a real athlete's lab results. Generated for Atlas software tests.
+# synthetic: true
+date,marker,value,unit,method,reference_low,reference_high,lab,fasting
+2026-12-01,Ferritin,40,ng/mL,immunoassay,30,400,Synthetic Lab,yes
+2026-12-01,Haemoglobin,14.9,g/dL,photometric,13.5,17.5,Synthetic Lab,yes
+2026-12-01,Creatine kinase,900,U/L,enzymatic,39,308,Synthetic Lab,yes
+2026-12-01,25-OH vitamin D,78,nmol/L,LC-MS/MS,50,125,Synthetic Lab,yes
+2026-12-01,25-OH vitamin D,31,ng/mL,immunoassay,20,50,Other Synthetic Lab,yes
+2026-12-01,CRP,<1,mg/L,immunoturbidimetric,,5,Synthetic Lab,yes

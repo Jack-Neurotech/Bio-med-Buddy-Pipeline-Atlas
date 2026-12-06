@@ -1,0 +1,7 @@
+---
+description: Athletic Performance Intelligence Pipeline Atlas rules (shared with CLAUDE.md)
+alwaysApply: true
+---
+Follow the repository root `CLAUDE.md`. It is the single source for architecture, contracts and acceptance criteria.
+Specification: `neurobuddy-coach/docs/spec/Athletic_Performance_Intelligence_NeuroBuddy_Implementation_Specification.pdf`.
+Backlog and status: `neurobuddy-coach/docs/ATLAS_STATUS.md`. Do not start an independent implementation of something listed there.

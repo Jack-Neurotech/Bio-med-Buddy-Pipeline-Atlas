@@ -1,0 +1,13 @@
+# TEMPLATE: 2D pose landmarks of one runner filmed from the side, one row per video frame.
+# test_date: YYYY-MM-DD
+# fps: 60
+# coords: px
+# frame_width: 1920
+# frame_height: 1080
+# view: side, camera still at hip height, runner facing right or left
+# surface: treadmill
+# speed_kmh: 
+# Columns: time_s, then for each landmark <name>_x, <name>_y (image pixels, y grows downwards; or 0-1 with
+# "coords: normalized") and <name>_v (visibility 0-1, MediaPipe Pose landmark order). Missing points: leave empty.
+# At least 6 s of steady running. Contact time needs fps 50 or more.
+time_s,nose_x,nose_y,nose_v,left_ear_x,left_ear_y,left_ear_v,right_ear_x,right_ear_y,right_ear_v,left_shoulder_x,left_shoulder_y,left_shoulder_v,right_shoulder_x,right_shoulder_y,right_shoulder_v,left_hip_x,left_hip_y,left_hip_v,right_hip_x,right_hip_y,right_hip_v,left_knee_x,left_knee_y,left_knee_v,right_knee_x,right_knee_y,right_knee_v,left_ankle_x,left_ankle_y,left_ankle_v,right_ankle_x,right_ankle_y,right_ankle_v,left_heel_x,left_heel_y,left_heel_v,right_heel_x,right_heel_y,right_heel_v,left_foot_index_x,left_foot_index_y,left_foot_index_v,right_foot_index_x,right_foot_index_y,right_foot_index_v

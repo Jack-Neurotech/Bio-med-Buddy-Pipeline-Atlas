@@ -1,0 +1,7 @@
+# TEMPLATE: blood lactate step test, one row per stage (end-of-stage sample).
+# test_date: YYYY-MM-DD
+# protocol: cycle_3min_50w
+# sport: cycling
+# Columns: stage, workload_w (or speed_kmh instead), lactate_mmol_l, optional hr_bpm.
+# An optional resting row uses workload 0. At least 3 exercise stages, increasing intensity.
+stage,workload_w,lactate_mmol_l,hr_bpm

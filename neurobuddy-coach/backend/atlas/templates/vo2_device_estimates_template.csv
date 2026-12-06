@@ -1,0 +1,3 @@
+# TEMPLATE: VO2 max estimates from a watch or app. Kept separate from lab CPET values.
+# Columns: date (YYYY-MM-DD), vo2max_ml_kg_min, optional device.
+date,vo2max_ml_kg_min,device

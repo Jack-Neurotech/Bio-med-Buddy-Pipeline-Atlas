@@ -1,0 +1,7 @@
+# SYNTHETIC FIXTURE: provider-style VO2 max estimates (not lab measurements).
+# synthetic: true
+date,vo2max_ml_kg_min,device
+2026-11-01,55,synthetic-watch
+2026-11-08,56,synthetic-watch
+2026-11-15,55,synthetic-watch
+2026-11-22,57,synthetic-watch

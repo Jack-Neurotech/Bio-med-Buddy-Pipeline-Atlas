@@ -1,0 +1,135 @@
+/* Pipeline Atlas additions. Reuses the Neuro-Buddy tokens and panels from styles.css. */
+.atlas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.atlas-card{position:relative;border:1px solid var(--outline);background:var(--panel);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.atlas-card:hover,.atlas-card:focus-within{border-color:#655d99}
+.atlas-card-link{position:absolute;inset:0;border-radius:16px;z-index:0}
+.atlas-card-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.atlas-card-head{display:flex;gap:12px;align-items:flex-start}
+.atlas-card-head h3{font-size:16px;margin:2px 0 4px}
+.atlas-card-head p{font-size:12px}
+.atlas-num{flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;color:#0b1025;background:linear-gradient(135deg,#887dff,#56d5d0)}
+.atlas-card-planned .atlas-num{background:#29354e;color:#91a0ba}
+.atlas-modules{display:flex;flex-wrap:wrap;gap:6px;position:relative;z-index:1}
+.atlas-module{font-size:11px;text-decoration:none;border-radius:7px;padding:5px 8px;background:#1d2640;color:#b8c4d9;border:1px solid #303c59}
+.atlas-module:hover{border-color:var(--accent)}
+.atlas-module.atlas-implemented,.atlas-module.atlas-existing{background:#15322f;color:#9de8da;border-color:#2a5854}
+.atlas-module.atlas-deferred{opacity:.6}
+.atlas-card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto}
+.atlas-card-foot small{color:var(--muted);font-size:11px}
+.atlas-crumbbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.atlas-crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.atlas-crumbs a{color:#c4c2ff}
+.atlas-subtabs{display:flex;gap:6px;flex-wrap:wrap}
+.atlas-subtabs .nav-button{width:auto;padding:9px 12px}
+.atlas-inline-field{margin:0;min-width:240px}
+.atlas-sources{display:flex;flex-wrap:wrap;gap:10px;margin:-8px 0 20px}
+.atlas-source{border:1px solid var(--outline);background:#161f35;border-radius:10px;padding:9px 12px;display:grid;gap:3px;font-size:12px}
+.atlas-source small{color:var(--muted);font-size:10px}
+.atlas-source.atlas-implemented,.atlas-source.atlas-existing{border-color:#2a5854}
+.atlas-source.atlas-planned{opacity:.7}
+.atlas-settings-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+.atlas-settings-grid input,.atlas-settings-grid select{width:100%;min-width:0}
+.atlas-settings-grid .field{margin:8px 0}
+.atlas-validation p{margin:6px 0;font-size:12px}
+.atlas-progress{margin-top:12px}
+.atlas-progress ul{margin:6px 0;padding-left:18px;font-size:12px}
+.atlas-role-ref{background:#1f4a3a!important;color:#9ff0c8!important}
+.atlas-role{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#29284e;color:#d2cfff;font-size:10px;margin-right:4px}
+.atlas-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.atlas-filters .field{margin:0}
+.atlas-check{display:flex!important;align-items:center;gap:6px}
+.atlas-jobs{margin-bottom:14px;display:flex;gap:6px;flex-wrap:wrap}
+.atlas-frame{width:100%;height:calc(100vh - 380px);min-height:480px;border:1px solid var(--outline);border-radius:10px;background:#0b1020;margin-top:10px}
+.atlas-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.atlas-chip{display:inline-flex;align-items:center;gap:6px;background:#29284e;color:#d2cfff;border-radius:16px;padding:4px 6px 4px 11px;font-size:11px}
+.atlas-chip button{border:0;background:#3a3870;color:#fff;border-radius:50%;width:20px;height:20px;line-height:1}
+.recording[draggable="true"],summary[draggable="true"]{cursor:grab}
+@media(max-width:670px){.atlas-grid{grid-template-columns:1fr}.atlas-settings-grid{grid-template-columns:1fr}.atlas-inline-field{min-width:0;width:100%}}
+.atlas-drop-icon{font-size:34px;color:#adabf8;line-height:1}
+.atlas-module.atlas-fixture{background:#2e2a14;color:#f0dc8a;border-color:#5a4f1f}
+.atlas-module.atlas-reference{background:#1b2440;color:#b8c8f0;border-color:#33406a;border-style:dashed}
+.atlas-source.atlas-fixture{border-color:#5a4f1f}
+.atlas-legend{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.atlas-legend .atlas-module{cursor:default}
+#pipeline-planned a{color:#9de8da}
+/* Parts of a pipeline under each athlete (P01: HRV, VO2 max, lactate, HR recovery, biomarkers) */
+.folder .part-folder{background:#141c31;border-color:#2f3a55}
+.folder .part-folder.part-current{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.part-folder>summary{font-size:12px;padding:11px 13px}
+.atlas-part-tag{font-size:10px;font-weight:600;border-radius:6px;padding:2px 6px;margin-left:6px;border:1px solid}
+.atlas-part-tag.atlas-implemented{background:#15322f;color:#9de8da;border-color:#2a5854}
+.atlas-part-tag.atlas-fixture{background:#2e2a14;color:#f0dc8a;border-color:#5a4f1f}
+.atlas-part-processing{font-size:10px;color:#c9c7ff}
+.atlas-accepts{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11px}
+.atlas-accepts-label{color:var(--muted);font-weight:700}
+.atlas-accept{background:#1d2742;border:1px solid #3a4766;border-radius:6px;padding:4px 7px;color:#dbe2f4}
+.atlas-accept small{color:var(--muted);font-size:10px}
+.atlas-accept-planned{opacity:.6;border-style:dashed}
+.atlas-template{color:var(--teal);font-size:10px;margin-left:4px}
+.atlas-input-table{width:100%;border-collapse:collapse;font-size:11px;margin:6px 0 4px}
+.atlas-input-table th,.atlas-input-table td{border-bottom:1px solid var(--outline);text-align:left;padding:6px;vertical-align:top}
+.atlas-input-table th{color:#aeaded}
+.atlas-input-table a{color:var(--teal)}
+.atlas-import-h{font-size:13px;margin:14px 0 4px}
+.atlas-input-table tr.atlas-accept-planned{border-style:none;opacity:.6}
+.atlas-license-warning{border:1px solid #a65365;background:#38232f;border-radius:10px;padding:10px 13px;margin:10px 0;font-size:12px}
+.atlas-license-warning p{color:#ffd6d6;font-size:11px}
+.atlas-license-warning label{display:flex;gap:8px;align-items:flex-start;color:#ffe3e3}
+#ds-record{width:100%;margin-top:6px}
+#ds-info a,.atlas-license-warning a{color:#7fe3d2;text-decoration:underline}
+#ds-pick{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis}
+
+/* Report folders: longitudinal report with its baseline/testing file reports in a folder below it */
+.report-row{display:flex;align-items:stretch;gap:6px}.report-row .run-item{flex:1;min-width:0}.report-row .danger-icon{margin-left:0;align-self:center;flex:0 0 auto}
+.team-folder>summary .danger-icon{margin-left:auto}
+.longitudinal{display:grid;gap:6px;border-left:3px solid var(--accent);padding-left:8px}
+.folder.file-folder{margin-left:14px;background:#121a2e!important;border-style:dashed}
+.folder.file-folder>summary{font-size:12px;padding:9px 12px}
+.pipeline-folder>summary{font-size:12px}
+.link-button{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font-size:inherit}
+#view-reports .analysis-grid{grid-template-columns:minmax(420px,1fr) minmax(0,1.55fr)}
+#reports-tree .folder .folder-inner{padding:8px 8px 10px;gap:7px}#reports-tree .folder>summary{padding:11px 12px}
+#reports-tree .run-item{padding:9px 11px}#reports-tree .run-item small{margin-top:4px}
+.pipeline-folder>summary{font-size:13px;background:#1d2747}.part-folder-r>summary{font-size:12px}
+
+/* P04 entry form */
+.atlas-entry-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 14px}
+.atlas-entry-grid .field{margin:9px 0;min-width:0}
+.atlas-entry-unit>*{min-width:0;width:100%}
+.atlas-entry-row{display:grid;grid-template-columns:56px repeat(3,minmax(0,1fr));gap:8px;align-items:center;margin:6px 0;font-size:12px;color:var(--muted)}
+.atlas-entry-unit{display:grid;grid-template-columns:minmax(0,1fr) minmax(96px,auto);gap:6px;margin-top:6px}
+.atlas-entry-actions{margin-top:4px}
+#atlas-entry-status:empty{display:none}
+.atlas-entry-more{margin:10px 0;border:1px solid var(--border,#d8dde3);border-radius:8px;padding:6px 10px}
+.atlas-entry-more>summary{cursor:pointer;font-weight:600}
+.atlas-pdf-pick{border:1px dashed var(--border,#3a4566);border-radius:8px;padding:8px 12px;margin-bottom:8px}
+.atlas-pdf-h{margin:12px 0 0;font-size:14px}
+.atlas-entry-unit.atlas-ref{margin-top:4px;grid-template-columns:1fr 1fr}.atlas-ref input{font-size:12px}
+.atlas-pdf-note{display:block;margin-top:4px;color:var(--muted,#8b95b5);font-size:12px}
+.atlas-pdf-ok{border-left:3px solid #3fb27f;padding-left:8px}
+.atlas-pdf-check{border-left:3px solid #e0a43a;padding-left:8px}
+.atlas-pdf-issues{margin:4px 0 0 16px;padding:0;font-size:12px;color:#e0b25a}
+.atlas-check{display:flex;gap:8px;align-items:center;margin:10px 0;font-weight:600}
+.atlas-pdf-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+.atlas-pdf-table th,.atlas-pdf-table td{padding:4px;border-bottom:1px solid var(--border,#2a3350);vertical-align:top;text-align:left}
+.atlas-pdf-table input[type=text]{width:100%;min-width:52px;font-size:12px}
+.atlas-pdf-table tr.atlas-pdf-check td:first-child{border-left:3px solid #e0a43a}
+.atlas-pdf-table input[data-k=marker]{min-width:170px}
+/* P06 check-in response window */
+.atlas-ci-window{margin-top:10px}.atlas-ci-window .group-heading{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.atlas-ci-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.atlas-ci-row{border:1px solid var(--line,#dde3ea);border-radius:10px;padding:8px 10px;display:grid;gap:4px}
+.atlas-ci-row small{overflow-wrap:anywhere}.atlas-ci-status{font-size:.8rem;padding:1px 8px;border-radius:999px;background:#eef1f4;margin-left:4px}
+.atlas-ci-answered .atlas-ci-status{background:#e3f5e8;color:#155d2b}.atlas-ci-sent .atlas-ci-status{background:#fff4d6;color:#7a5400}
+.atlas-ci-expired,.atlas-ci-cancelled{opacity:.7}
+.atlas-ci-answers h3{margin:14px 0 6px;font-size:1rem}.atlas-ci-open{border-left:3px solid #9db7e0;padding:4px 10px;margin:8px 0}
+.atlas-ci-open p{margin:4px 0;white-space:normal}
+/* P07 food rows */
+.atlas-food-rows{display:grid;gap:8px;margin:6px 0}
+.atlas-food-row{display:grid;grid-template-columns:minmax(0,1fr) 110px 80px 32px;gap:8px;align-items:center}
+.atlas-food-pick{position:relative;min-width:0}.atlas-food-pick input{width:100%}
+.atlas-food-row input[data-k=grams]{width:100%}
+.atlas-food-list{position:absolute;z-index:20;left:0;right:0;top:100%;margin:2px 0 0;padding:4px;list-style:none;max-height:260px;overflow:auto;
+  background:var(--panel,#141a2b);border:1px solid var(--line,#33405c);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.atlas-food-list button{display:block;width:100%;text-align:left;background:none;border:0;color:inherit;padding:6px 8px;border-radius:6px;cursor:pointer;font:inherit;font-size:.9rem}
+.atlas-food-list button:hover,.atlas-food-list button:focus{background:rgba(127,140,255,.18)}
+.atlas-food-list small{opacity:.7;margin-left:6px}

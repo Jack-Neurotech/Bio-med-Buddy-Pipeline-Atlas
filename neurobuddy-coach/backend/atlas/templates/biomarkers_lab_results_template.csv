@@ -1,0 +1,4 @@
+# TEMPLATE: lab results, one row per marker per date. Copy unit, method and range from the lab report.
+# Censored results can be written as <1 or >500. Values are never converted between units.
+# Columns: date, marker, value, unit, method, reference_low, reference_high, lab, fasting (yes/no).
+date,marker,value,unit,method,reference_low,reference_high,lab,fasting

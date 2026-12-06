@@ -1,0 +1,8 @@
+# TEMPLATE: VO2 max from a CPET (breath-by-breath or averaged) export.
+# test_date: YYYY-MM-DD
+# body_mass_kg: YOUR_MASS_KG
+# protocol: ramp_cycle_25w_per_min
+# method: lab_cpet_breath_by_breath
+# Columns: time_s (from start), phase (rest/exercise/recovery), one VO2 column
+# (vo2_l_min, vo2_ml_min or vo2_ml_kg_min), optional vco2_ml_min, hr_bpm, workload_w.
+time_s,phase,vo2_ml_min,vco2_ml_min,hr_bpm,workload_w

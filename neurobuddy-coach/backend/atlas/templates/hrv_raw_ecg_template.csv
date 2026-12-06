@@ -1,0 +1,5 @@
+# TEMPLATE: HRV from a raw single-lead ECG. Beats are detected with NeuroKit2.
+# fs_hz: 250
+# Set fs_hz above to your sampling rate (100-2000 Hz). One row per sample, at least 60 s.
+# Column ecg_mv = millivolts (or ecg_uv = microvolts).
+ecg_mv

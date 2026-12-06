@@ -1,0 +1,18 @@
+# SYNTHETIC FIXTURE: not a real athlete's lab results. Generated for Atlas software tests.
+# synthetic: true
+date,marker,value,unit,method,reference_low,reference_high,lab,fasting
+2026-09-01,Ferritin,80,ng/mL,immunoassay,30,400,Synthetic Lab,yes
+2026-09-01,Haemoglobin,15.0,g/dL,photometric,13.5,17.5,Synthetic Lab,yes
+2026-09-01,Creatine kinase,180,U/L,enzymatic,39,308,Synthetic Lab,yes
+2026-09-01,25-OH vitamin D,75,nmol/L,LC-MS/MS,50,125,Synthetic Lab,yes
+2026-09-01,CRP,<1,mg/L,immunoturbidimetric,,5,Synthetic Lab,yes
+2026-10-01,Ferritin,85,ng/mL,immunoassay,30,400,Synthetic Lab,yes
+2026-10-01,Haemoglobin,15.2,g/dL,photometric,13.5,17.5,Synthetic Lab,yes
+2026-10-01,Creatine kinase,220,U/L,enzymatic,39,308,Synthetic Lab,yes
+2026-10-01,25-OH vitamin D,80,nmol/L,LC-MS/MS,50,125,Synthetic Lab,yes
+2026-10-01,CRP,<1,mg/L,immunoturbidimetric,,5,Synthetic Lab,yes
+2026-11-01,Ferritin,90,ng/mL,immunoassay,30,400,Synthetic Lab,yes
+2026-11-01,Haemoglobin,14.8,g/dL,photometric,13.5,17.5,Synthetic Lab,yes
+2026-11-01,Creatine kinase,200,U/L,enzymatic,39,308,Synthetic Lab,yes
+2026-11-01,25-OH vitamin D,85,nmol/L,LC-MS/MS,50,125,Synthetic Lab,yes
+2026-11-01,CRP,1.2,mg/L,immunoturbidimetric,,5,Synthetic Lab,yes
